@@ -1,0 +1,11 @@
+{
+  "name": "foodframe",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "build": "python3 build.py",
+    "test": "node --test tests/server.test.mjs",
+    "test:browser": "python3 tests/acceptance.py"
+  }
+}

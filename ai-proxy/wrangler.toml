@@ -1,0 +1,19 @@
+name = "foodframe-ai"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Адреса вашого сайту БЕЗ шляху та скісної риски в кінці. Наприклад: https://myname.github.io
+ALLOWED_ORIGIN = "https://ВАШ-ЛОГІН.github.io"
+# Обмеження: запитів за хвилину з однієї адреси та за добу від усіх разом
+PER_MINUTE = "8"
+PER_DAY = "200"
+MODEL = "claude-haiku-5-5"
+
+[[durable_objects.bindings]]
+name = "LIMITER"
+class_name = "Limiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limiter"]
