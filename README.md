@@ -1,6 +1,6 @@
 # FoodFrame
 
-[![Тести](https://github.com/IrynaPoltoratska/FoodFrame/actions/workflows/tests.yml/badge.svg)](https://github.com/IrynaPoltoratska/FoodFrame/actions/workflows/tests.yml)
+(https://github.com/IrynaPoltoratska/FoodFrame/actions/workflows/tests.yml)
 
 Сайт, який допомагає обрати страву за короткими відео: побачити її зблизька, дізнатися ціну, склад і заклад. Інтерфейс український. Дані демонстраційні: заклади, ціни, адреси та склади вигадані.
 
@@ -73,7 +73,6 @@
     npm test                         # 12 тестів сервера (node:test)
     python3 tests/acceptance.py      # 140 перевірок у браузері (pip install -r tests/requirements.txt)
 
-GitHub Actions ([`.github/workflows/tests.yml`](.github/workflows/tests.yml)) після кожної зміни перевіряє збірку та запускає обидва набори тестів.
 
 | Файл | Що всередині |
 |---|---|
